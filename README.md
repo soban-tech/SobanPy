@@ -1,5 +1,11 @@
 # 🐍 SobanPy
+## Project Update
 
+SobanPy is a Python Error Detector and AI Explanation Tool
+built using Python, Streamlit, and the Gemini API.
+
+This project helps beginners understand Python errors
+through automatic detection and AI-generated explanations.
 ### Python Error Detector & AI Explanation Tool
 
 SobanPy is a beginner-friendly Python tool that detects common Python errors and uses Google Gemini AI to explain them in simple language.
