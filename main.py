@@ -62,7 +62,7 @@ def explain_error(error):
     prompt = f"""
 You are a beginner-friendly Python teacher.
 
-Explain this error briefly and clearly.
+Explain this error briefly and clearly to programmers.
 
 Error type: {error["error_type"]}
 Error message: {error["message"]}
