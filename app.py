@@ -11,7 +11,7 @@ st.set_page_config(
 
 # Header
 st.title("SobanPy")
-st.caption("Python Error Detector & AI Explanation Tool")
+st.caption("Python Error Detector and AI Explanation Tool")
 
 st.markdown("""
 **Created by Muhammad Soban**  
